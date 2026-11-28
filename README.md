@@ -11,12 +11,11 @@
 <h2>🎥 Screenshots:</h2>
 <p>j'en ferait de nouveaux bientot..</p>
 
-<h2>🧐 Pourquoi nous?</h2>
+<h2>🧐 Pourquoi?</h2>
 
-
-*   Freelance
-*   Indépendant
-*   Bon délire
+*   Pour apprendre
+*   Fun
+*   Envie de faire un eco systeme et comprendre comment sa fonctionne.
 
 <h2>🛠️ Guide d'installation :</h2>
 

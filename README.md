@@ -27,6 +27,6 @@
 
 <h2>🍰 Contributions:</h2>
 
-<p>AinTea - L'installeur de la version lite : https://github.com/AinTEAsports</p>
+<p>AinTea - Une partie du code de l'installeur en bash de la version lite : https://github.com/AinTEAsports</p>
 
 [![Star History Chart](https://api.star-history.com/svg?repos=acth2/CydraProject&type=Date)](https://star-history.com/#acth2/CydraProject&Date)

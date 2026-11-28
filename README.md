@@ -9,9 +9,7 @@
 [https://discord.gg/V97QUCTCrH](https://discord.gg/V97QUCTCrH)
 
 <h2>🎥 Screenshots:</h2>
-
-
-<p align="center"><img src="https://raw.githubusercontent.com/acth2/A2WM/main/.demonstration/demonstration1.png" alt="project-image"></p>
+<p>j'en ferait de nouveaux bientot..</p>
 
 <h2>🧐 Pourquoi nous?</h2>
 
